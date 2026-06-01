@@ -1,0 +1,19 @@
+- generic [ref=e85]:
+  - generic [ref=e86]:
+    - heading "🏴‍☠️ Treasure Hunt" [level=4] [ref=e87]
+    - paragraph [ref=e88]: 登入或註冊以記錄你的遊戲分數
+  - generic [ref=e90]:
+    - tablist [ref=e91]:
+      - tab "登入" [selected] [ref=e92]
+      - tab "註冊" [ref=e93]
+    - generic [ref=e94]:
+      - generic [ref=e95]:
+        - generic [ref=e96]: 帳號
+        - textbox "帳號" [ref=e97]:
+          - /placeholder: 輸入帳號
+      - generic [ref=e98]:
+        - generic [ref=e99]: 密碼
+        - textbox "密碼" [ref=e100]:
+          - /placeholder: 輸入密碼
+      - button "登入" [ref=e101]
+    - tabpanel "登入"

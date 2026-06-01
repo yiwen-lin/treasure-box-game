@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx vercel *)",
+      "mcp__playwright__browser_take_screenshot"
+    ]
+  }
+}

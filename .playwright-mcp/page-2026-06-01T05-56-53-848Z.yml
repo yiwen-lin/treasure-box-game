@@ -1,0 +1,35 @@
+- generic [ref=e23]:
+  - generic [ref=e24]:
+    - generic [ref=e25]: Hi, player_a
+    - button "登出" [ref=e26]
+  - generic [ref=e28]:
+    - heading "🏆 最佳分數:$0" [level=4] [ref=e30]:
+      - text: "🏆 最佳分數:"
+      - generic [ref=e31]: $0
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: 近期對局
+        - paragraph [ref=e35]: 尚無記錄,開始玩一局吧!
+      - generic [ref=e36]:
+        - paragraph [ref=e37]: 本機排行榜
+        - generic:
+          - table:
+            - rowgroup
+  - generic [ref=e38]:
+    - heading "🏴‍☠️ Treasure Hunt Game 🏴‍☠️" [level=1] [ref=e39]
+    - paragraph [ref=e40]: Click on the treasure chests to discover what's inside!
+    - paragraph [ref=e41]: "💰 Treasure: +$100 | 💀 Skeleton: -$50"
+  - generic [ref=e43]:
+    - text: "Current Score:"
+    - generic [ref=e44]: $0
+  - generic [ref=e46]: 遊戲結果
+  - generic [ref=e47]:
+    - generic [ref=e48]:
+      - img "Treasure Chest" [ref=e50]
+      - generic [ref=e52]: Click to open!
+    - generic [ref=e53]:
+      - img "Treasure Chest" [ref=e55]
+      - generic [ref=e57]: Click to open!
+    - generic [ref=e58]:
+      - img "Treasure Chest" [ref=e60]
+      - generic [ref=e62]: Click to open!

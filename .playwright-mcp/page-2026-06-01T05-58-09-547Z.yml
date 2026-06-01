@@ -1,0 +1,48 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: Hi, player_a
+    - button "登出" [ref=e6]
+  - generic [ref=e8]:
+    - heading "🏆 最佳分數:$50" [level=4] [ref=e10]:
+      - text: "🏆 最佳分數:"
+      - generic [ref=e11]: $50
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - paragraph [ref=e14]: 近期對局
+        - table [ref=e16]:
+          - rowgroup [ref=e17]:
+            - row "結果 分數 時間" [ref=e18]:
+              - columnheader "結果" [ref=e19]
+              - columnheader "分數" [ref=e20]
+              - columnheader "時間" [ref=e21]
+          - rowgroup [ref=e22]:
+            - row "🎉 贏 $50 06/01 下午01:57" [ref=e23]:
+              - cell "🎉 贏" [ref=e24]
+              - cell "$50" [ref=e25]
+              - cell "06/01 下午01:57" [ref=e26]
+      - generic [ref=e27]:
+        - paragraph [ref=e28]: 本機排行榜
+        - table [ref=e30]:
+          - rowgroup [ref=e31]:
+            - row "1. player_a $50" [ref=e32]:
+              - cell "1." [ref=e33]
+              - cell "player_a" [ref=e34]
+              - cell "$50" [ref=e35]
+  - generic [ref=e36]:
+    - heading "🏴‍☠️ Treasure Hunt Game 🏴‍☠️" [level=1] [ref=e37]
+    - paragraph [ref=e38]: Click on the treasure chests to discover what's inside!
+    - paragraph [ref=e39]: "💰 Treasure: +$100 | 💀 Skeleton: -$50"
+  - generic [ref=e41]:
+    - text: "Current Score:"
+    - generic [ref=e42]: $0
+  - generic [ref=e44]: 遊戲結果
+  - generic [ref=e45]:
+    - generic [ref=e46]:
+      - img "Treasure Chest" [ref=e48]
+      - generic [ref=e50]: Click to open!
+    - generic [ref=e51]:
+      - img "Treasure Chest" [ref=e53]
+      - generic [ref=e55]: Click to open!
+    - generic [ref=e56]:
+      - img "Treasure Chest" [ref=e58]
+      - generic [ref=e60]: Click to open!
